@@ -1,0 +1,14 @@
+.card-custom {
+    max-width: 850px;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.bg-panel {
+    background-color: #003a78;
+    padding: 40px 20px;
+}
+
+body {
+    font-family: "Segoe UI", sans-serif;
+}
